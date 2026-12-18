@@ -1,0 +1,6 @@
+{
+  "name": "NEXIFY MUSIC",
+  "description": "Reproductor musical futurista con almacenamiento local permanente, importación y copias de seguridad en ZIP, y biblioteca offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">NEXIFY MUSIC</string>
+    <string name="tagline">TU MÚSICA, SIEMPRE CONTIGO</string>
+    <string name="menu_upload_title">SUBIR MÚSICA</string>
+    <string name="menu_upload_subtitle">ZIP, MP3, WAV, OGG, M4A, AAC y Videos MP4</string>
+    <string name="menu_library_title">VER MÚSICA</string>
+    <string name="menu_library_subtitle">Abrir reproductor de música, videos y biblioteca</string>
+    <string name="nav_back">Volver</string>
+    <string name="search_placeholder">Buscar por título, artista o archivo…</string>
+    <string name="tab_all">Todas</string>
+    <string name="tab_videos">Videos</string>
+    <string name="tab_recent">Recientes</string>
+    <string name="tab_favorites">Favoritos</string>
+    <string name="confirm_delete_title">¿Eliminar canción?</string>
+    <string name="confirm_delete_message">Se eliminará permanentemente de tu dispositivo y de la base de datos local. Esta acción no se puede deshacer.</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="empty_library_title">Tu biblioteca está vacía</string>
+    <string name="empty_library_hint">Vuelve al menú principal y pulsa SUBIR MÚSICA para importar canciones o archivos ZIP.</string>
+    <string name="menu_game_mode_title">MODO JUEGO</string>
+    <string name="menu_game_mode_subtitle">Escucha tu música jugando Roblox, Free Fire y más</string>
+</resources>
